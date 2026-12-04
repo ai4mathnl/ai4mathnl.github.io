@@ -12,15 +12,14 @@ file at the repository root in step.
 
 | What | Where |
 |------|-------|
-| Date, time, venue, registration form | `_config.yml` (`workshop:` block) |
+| Date, time, venue | `_config.yml` (`workshop:` block) |
 | Programme | `_data/program.yml` |
 | Breakout instructions linked from the programme | `assets/breakoutsessions.pdf`, a copy of `workshop/instructions.pdf` from the AI4MathVision repository; copy it again when `instructions.tex` changes |
 | Organisers | `_data/organisers.yml` |
 | Page text | `index.html` |
-| Registration page | `register.html` (served at `/register/`) |
 | Vision document page | `vision.html` (served at `/vision/`); its content is generated, see below |
 | Styling | `assets/css/site.css` (not `style.css`: the default GitHub Pages theme writes its own file to that name) |
-| Calendar file offered by "Add to calendar" | `calendar.ics` (reads `_config.yml`) |
+| Calendar file at `/calendar.ics`, no longer linked from the pages | `calendar.ics` (reads `_config.yml`) |
 | Logos, icons, sharing card | `assets/img/` |
 
 The sharing card (`assets/img/social-card.png`) is never shown on the page: it
@@ -33,16 +32,7 @@ pip install pillow font-hanken-grotesk
 python3 tools/social_card.py
 ```
 
-## Opening registration
-
-Registration and payment run through CWI's store. The product page URL sits in
-`workshop.registration_url` in `_config.yml`, with the price in
-`workshop.registration_fee`. While the URL is set, `/register/` shows a button
-to the store and the front page shows a "Register" button. Empty the URL to
-close registration: both pages then say registration is temporarily closed.
-
-The store sends `X-Frame-Options: DENY`, so it cannot be embedded in the page;
-`/register/` links out to it instead.
+## CWI's copy of the page
 
 CWI also publishes a copy of this page at
 <https://www.cwi.nl/en/research/computational-imaging/events/ai4math-workshop-shaping-the-future-of-mathematics-with-ai/>.

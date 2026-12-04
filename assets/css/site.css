@@ -71,7 +71,14 @@ a:hover { color: var(--accent-dark); }
   color: #3d4855;
 }
 
+/* Where the lead closes the hero, the accent bar ends with the text. */
+.hero__lead:last-child { margin-bottom: 0; }
+
 /* ---- Date / time / location ---- */
+/* On the front page these sit below the photo, outside the hero. */
+.details { margin-bottom: 3rem; }
+.details > :last-child { margin-bottom: 0; }
+
 .facts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -118,8 +125,8 @@ a:hover { color: var(--accent-dark); }
 
 .button:hover { background: var(--accent-dark); color: #fff; }
 
-/* Secondary action: same shape, so it lines up with Register, but it does not
-   compete with it. */
+/* Secondary action: same shape, so it lines up with the main button, but it
+   does not compete with it. */
 .button--quiet {
   background: #fff;
   color: var(--accent);
@@ -139,15 +146,29 @@ a:hover { color: var(--accent-dark); }
   margin: 0.9rem 0 0;
 }
 
-.notice {
-  background: var(--tint);
-  border: 1px solid #cfdae6;
-  border-radius: 6px;
-  padding: 0.6rem 0.9rem;
-  margin: 0;
-  font-size: 0.92rem;
-  color: #35506b;
+/* ---- Group photo ---- */
+/* A little narrower than the text column, and centred in it. */
+.photo {
+  width: 80%;
+  margin: 0 auto 3rem;
 }
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.photo__caption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Stays on one line, so the credit is never split from its "Photo:" label. */
+.photo__credit { white-space: nowrap; }
 
 /* ---- Callout ---- */
 /* The only solid block of colour on the page, so that it is not overlooked:
@@ -620,6 +641,7 @@ button.button {
 }
 
 @media (max-width: 480px) {
+  .photo { width: 100%; }
   .page { padding-top: 1.75rem; }
   .hero__kicker { font-size: 0.9rem; }
   .hero__organiser img { height: 90px; }

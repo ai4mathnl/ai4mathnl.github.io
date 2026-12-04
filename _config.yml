@@ -18,17 +18,9 @@ workshop:
   venue_url: "https://www.cwi.nl/en/about/visitor-information/"
   room: "Turing room"
   address: "Science Park 123, 1098 XG Amsterdam"
-  # UTC stamps for the calendar file. December is CET, so UTC+1.
+  # UTC stamps for the calendar file (calendar.ics). December is CET, so UTC+1.
   start_utc: "20261204T083000Z"
   end_utc: "20261204T140000Z"
-  # Registration and payment run through CWI's store, which refuses to be
-  # embedded, so /register/ links out to it. Empty this to close registration.
-  registration_url: "https://store.cwi.nl/catalogue/AI4Math_183/"
-  registration_fee: "€35"
-  # Cancellations before this date are refunded in full; requests go to CWI.
-  cancellation_deadline: "1 December"
-  cancellation_contact: "Nada Mitrovic"
-  cancellation_email: "nada.mitrovic@cwi.nl"
   contact_email: ""
 
 # The vision document at /vision/. While this is true the page announces in
