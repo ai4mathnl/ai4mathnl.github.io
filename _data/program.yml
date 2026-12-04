@@ -33,6 +33,7 @@
   kind: break
 - time: "14:15"
   title: "Plenary synthesis and discussion"
-  note: "Reporting back and next steps"
+  note: "First feedback on the topics (PDF)"
+  note_url: "/assets/AI4Math_Topics_FirstFeedback.pdf"
 - time: "15:00"
   title: "End of workshop"
