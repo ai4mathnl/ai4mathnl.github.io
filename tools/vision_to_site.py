@@ -641,8 +641,8 @@ def main():
         print(f"warning: {converter.editorial_seen} editorial note(s) are shown "
               "on the page; do not publish this version", file=sys.stderr)
     if titles != previous:
-        print("note: the section titles changed. The topics under \"What will "
-              "be discussed?\" on the front page follow them:", file=sys.stderr)
+        print("note: the section titles changed. The topics under \"What was "
+              "discussed?\" on the front page follow them:", file=sys.stderr)
         for title in titles:
             print(f"  - {title}", file=sys.stderr)
         print("  Check that the list still reads well there, and pass it on to "
