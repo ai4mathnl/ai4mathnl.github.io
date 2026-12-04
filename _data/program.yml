@@ -1,7 +1,8 @@
 ---
 # The programme. An item with no `speaker` simply renders without one. Items with
 # `kind: break` render as quiet bands that separate the sessions. An item with
-# `link_text` and `url` gets those words, linked, after its title.
+# `link_text` and `url` gets those words, linked, after its title. An item with
+# `note_url` has its `note` turned into a link to that address.
 - time: "09:30"
   title: "Arrival with coffee and tea"
   kind: break
@@ -18,11 +19,15 @@
   kind: break
 - time: "11:15"
   title: "Breakout discussions Rounds 1-2"
+  note: "Instructions and group schedule (PDF)"
+  note_url: "/assets/breakoutsessions.pdf"
 - time: "12:00"
   title: "Lunch"
   kind: break
 - time: "13:00"
   title: "Breakout discussions Rounds 3-5"
+  note: "Instructions and group schedule (PDF)"
+  note_url: "/assets/breakoutsessions.pdf"
 - time: "13:45"
   title: "Break"
   kind: break

@@ -88,7 +88,7 @@ image: /assets/img/social-card.png
             {%- if item.link_text %} <a href="{{ item.url | relative_url }}">{{ item.link_text }}</a>{% endif -%}
           </span>
           {%- if item.speaker -%}<span class="programme__speaker">{{ item.speaker }}</span>{%- endif -%}
-          {%- if item.note -%}<span class="programme__note">{{ item.note }}</span>{%- endif -%}
+          {%- if item.note -%}<span class="programme__note">{% if item.note_url %}<a href="{{ item.note_url | relative_url }}">{{ item.note }}</a>{% else %}{{ item.note }}{% endif %}</span>{%- endif -%}
         </span>
       </li>
     {%- endfor -%}

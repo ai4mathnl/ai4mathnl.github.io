@@ -14,6 +14,7 @@ file at the repository root in step.
 |------|-------|
 | Date, time, venue, registration form | `_config.yml` (`workshop:` block) |
 | Programme | `_data/program.yml` |
+| Breakout instructions linked from the programme | `assets/breakoutsessions.pdf`, a copy of `workshop/instructions.pdf` from the AI4MathVision repository; copy it again when `instructions.tex` changes |
 | Organisers | `_data/organisers.yml` |
 | Page text | `index.html` |
 | Registration page | `register.html` (served at `/register/`) |
