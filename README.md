@@ -51,7 +51,7 @@ python3 tools/vision_to_site.py path/to/vision.tex
 ```
 
 While `vision_draft` in `_config.yml` is true, the page says prominently that
-the text is a draft for discussion at the workshop. For the final version, set
+the text is the draft discussed at the workshop, now under revision. For the final version, set
 it to false and take "draft" out of the description in `vision.html`'s front
 matter.
 
