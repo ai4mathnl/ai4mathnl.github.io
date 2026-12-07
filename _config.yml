@@ -18,9 +18,6 @@ workshop:
   venue_url: "https://www.cwi.nl/en/about/visitor-information/"
   room: "Turing room"
   address: "Science Park 123, 1098 XG Amsterdam"
-  # UTC stamps for the calendar file (calendar.ics). December is CET, so UTC+1.
-  start_utc: "20261204T083000Z"
-  end_utc: "20261204T140000Z"
   contact_email: ""
 
 # The vision document at /vision/. While this is true the page announces in

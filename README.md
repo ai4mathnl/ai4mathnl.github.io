@@ -20,7 +20,6 @@ file at the repository root in step.
 | Page text | `index.html` |
 | Vision document page | `vision.html` (served at `/vision/`); its content is generated, see below |
 | Styling | `assets/css/site.css` (not `style.css`: the default GitHub Pages theme writes its own file to that name) |
-| Calendar file at `/calendar.ics`, no longer linked from the pages | `calendar.ics` (reads `_config.yml`) |
 | Logos, icons, sharing card | `assets/img/` |
 
 The sharing card (`assets/img/social-card.png`) is never shown on the page: it
