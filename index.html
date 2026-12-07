@@ -14,15 +14,43 @@ image: /assets/img/social-card.png
   </p>
 </header>
 
-{%- comment %} The one thing on this page that should not be overlooked. {% endcomment %}
-{%- comment %} The whole block is the link; the "button" inside it is only a label. {% endcomment %}
-<a class="callout" href="{{ '/vision/' | relative_url }}">
-  <div class="callout__text">
-    <h2 class="callout__title">{% if site.vision_draft %}Draft vision{% else %}Vision{% endif %} document</h2>
-    <p class="callout__note">The starting point of the discussions at the workshop.</p>
+<section class="section" id="documents">
+  <h2>Documents</h2>
+  {%- comment %}
+    One block per document, all of the same build: title, a sentence of
+    description, and a "button" that is only a label, since the whole block is
+    the link. The vision is the one that should not be overlooked, so it alone
+    is in solid colour; the others carry callout--quiet.
+  {% endcomment %}
+  <div class="documents">
+    <a class="callout" href="{{ '/vision/' | relative_url }}">
+      <div class="callout__text">
+        <h3 class="callout__title">{% if site.vision_draft %}Draft vision{% else %}Vision{% endif %} document</h3>
+        <p class="callout__note">AIM's {% if site.vision_draft %}draft {% endif %}vision for the Netherlands on the future of mathematics with AI, which was the starting point of the discussions at the workshop.</p>
+      </div>
+      <span class="button callout__button">Read the {% if site.vision_draft %}draft {% endif %}vision</span>
+    </a>
+    {%- comment %}
+      Waiting for the file. Once it is in assets/, put its name in the link,
+      check the description and move this block out of the comment:
+
+    <a class="callout callout--quiet" href="{{ '/assets/FILENAME.pdf' | relative_url }}">
+      <div class="callout__text">
+        <h3 class="callout__title">Introduction slides</h3>
+        <p class="callout__note">The slides of Christoph Brune's introduction to the workshop.</p>
+      </div>
+      <span class="button callout__button">Download PDF</span>
+    </a>
+    {% endcomment %}
+    <a class="callout callout--quiet" href="{{ '/assets/AI4Math_Topics_FirstFeedback.pdf' | relative_url }}">
+      <div class="callout__text">
+        <h3 class="callout__title">Highlights from the feedback</h3>
+        <p class="callout__note">The slides of the plenary synthesis, with the main points from the breakout discussions on each of the five topics of the draft vision.</p>
+      </div>
+      <span class="button callout__button">Download PDF</span>
+    </a>
   </div>
-  <span class="button callout__button">Read the {% if site.vision_draft %}draft {% endif %}vision</span>
-</a>
+</section>
 
 {%- comment %} The credit is a condition for using the photo: keep it with the image. {% endcomment %}
 {%- comment %} The page shows a 1600 px copy; the link goes to the original, group-photo-full.jpg. {% endcomment %}
