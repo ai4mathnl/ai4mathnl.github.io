@@ -17,13 +17,12 @@ image: /assets/img/social-card.png
 <section class="section" id="documents">
   <h2>Documents</h2>
   {%- comment %}
-    One block per document, all of the same build: title, a sentence of
-    description, and a "button" that is only a label, since the whole block is
-    the link. The vision is the one that should not be overlooked, so it alone
-    is in solid colour; the others carry callout--quiet.
+    One block per document, all of the same build and the same weight: title,
+    a sentence of description, and a "button" that is only a label, since the
+    whole block is the link.
   {% endcomment %}
   <div class="documents">
-    <a class="callout" href="{{ '/vision/' | relative_url }}">
+    <a class="callout callout--quiet" href="{{ '/vision/' | relative_url }}">
       <div class="callout__text">
         <h3 class="callout__title">{% if site.vision_draft %}Draft vision{% else %}Vision{% endif %} document</h3>
         <p class="callout__note">AIM's {% if site.vision_draft %}draft {% endif %}vision for the Netherlands on the future of mathematics with AI, which was the starting point of the discussions at the workshop.</p>

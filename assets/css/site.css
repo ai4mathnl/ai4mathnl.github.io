@@ -171,8 +171,8 @@ a:hover { color: var(--accent-dark); }
 .photo__credit { white-space: nowrap; }
 
 /* ---- Callout ---- */
-/* The only solid block of colour on the page, so that it is not overlooked:
-   everything else is white or pale. */
+/* A solid block of colour that is not overlooked. The front page currently
+   shows all its documents in the quiet variant below instead. */
 .callout {
   display: flex;
   flex-wrap: wrap;
@@ -222,7 +222,7 @@ a:hover { color: var(--accent-dark); }
   color: var(--accent-dark);
 }
 
-/* The other documents: the same block, without the solid colour. */
+/* The same block without the solid colour: white, with a border. */
 .callout--quiet,
 .callout--quiet:hover {
   background: #fff;
