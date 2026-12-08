@@ -15,6 +15,7 @@ file at the repository root in step.
 | Date, time, venue | `_config.yml` (`workshop:` block) |
 | Programme | `_data/program.yml` |
 | Breakout instructions linked from the programme | `assets/breakoutsessions.pdf`, a copy of `workshop/instructions.pdf` from the AI4MathVision repository; copy it again when `instructions.tex` changes |
+| Introduction slides linked under "Documents" and from the presentation in the programme | `assets/AI4Math_Vision_Introduction.pdf` |
 | Feedback slides linked under "Documents" and from the plenary session in the programme | `assets/AI4Math_Topics_FirstFeedback.pdf` |
 | Organisers | `_data/organisers.yml` |
 | Page text | `index.html` |

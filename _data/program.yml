@@ -12,6 +12,8 @@
   title: "Presentation"
   link_text: "draft vision document"
   url: "/vision/"
+  note: "Slides (PDF)"
+  note_url: "/assets/AI4Math_Vision_Introduction.pdf"
 - time: "10:45"
   title: "First reactions"
 - time: "11:00"
